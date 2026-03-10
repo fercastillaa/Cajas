@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+.caja1{
+    background-color:lightblue;
+    color:slategray;
+    height: 100px;
+    width: 200px;
+
+    line-height: 100px;
+    text-align: center;
+    border: 3.5px solid steelblue;
+    margin: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+    padding: 10px;
+}
+.caja2{
+    background-color: lightpink;
+    color: mediumvioletred;
+    height: 100px;
+    width: 200px;
+    line-height: 100px;
+    text-align: center;
+    border: 3.5px solid salmon;
+    margin: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+    padding: 10px;
+}
